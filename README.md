@@ -27,6 +27,10 @@
 <img src="https://img.shields.io/badge/ICITP-ITP--SA-6A5ACD?style=for-the-badge">
 </a>
 
+<a href="https://www.credly.com/earner/earned/badge/f98fca00-5dea-4ecf-a4fc-d8749cb88b47">
+<img src="https://img.shields.io/badge/CEH-In%20%FF0000?style=for-the-badge">
+</a>
+
 </div>
 
 
@@ -40,10 +44,6 @@
 
 <a href="YOUR_CCSP_LINK">
 <img src="https://img.shields.io/badge/ISC2-CCSP%20(In%20View)-00599C?style=for-the-badge&logo=isc2&logoColor=white">
-</a>
-
-<a href="YOUR_CEH_LINK">
-<img src="https://img.shields.io/badge/CEH-In%20Progress-FF0000?style=for-the-badge">
 </a>
 
 <a href="YOUR_SECURITY_PLUS_LINK">
