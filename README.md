@@ -28,7 +28,7 @@
 </a>
 
 <a href="https://www.credly.com/earner/earned/badge/f98fca00-5dea-4ecf-a4fc-d8749cb88b47">
-<img src="https://img.shields.io/badge/CEH-In%20%FF0000?style=for-the-badge">
+<img src="https://img.shields.io/badge/Cisco-CEH%20to%20CEH-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"">
 </a>
 
 </div>
